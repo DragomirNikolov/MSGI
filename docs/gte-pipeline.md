@@ -68,7 +68,7 @@ config = read_config(sys.argv[1])
 print(config['start_time'], config['end_time'], config['min_temp_arr'])
 PY
 # For a model configuration:
-python -m msgi.aux.config_reader -mcf "$MSGI_CONFIG"
+python -m msgi.auxiliary.config_reader -mcf "$MSGI_CONFIG"
 ```
 
 Set `GTE_CONFIG` and (for models) `MSGI_CONFIG` to your actual YAML paths first. MSGI model preprocessing truncates the GTE start/end timestamps to midnight and selects **whole input files by filename time**, inclusively. It does not trim their internal timesteps. A file dated later than midnight on the end date can therefore be skipped; choose the file coverage accordingly.

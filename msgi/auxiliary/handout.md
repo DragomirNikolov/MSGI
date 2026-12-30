@@ -14,7 +14,7 @@ It mirrors the GTE reader style by returning a Python dictionary.
 Use:
 
 ```python
-from msgi.aux.config_reader import read_config
+from msgi.auxiliary.config_reader import read_config
 
 cfg = read_config("/path/to/msgi_config.yaml")
 ```
@@ -34,7 +34,7 @@ The reader validates and requires:
 `msgi/model/model_preprocessing.py` now imports:
 
 ```python
-from msgi.aux.config_reader import read_config as read_msgi_config
+from msgi.auxiliary.config_reader import read_config as read_msgi_config
 ```
 
 And uses config values as follows:

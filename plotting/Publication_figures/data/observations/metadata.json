@@ -1,7 +1,7 @@
 {
-  "created_utc": "2026-09-22T13:47:37.472660+00:00",
+  "created_utc": "2026-10-28T14:04:08.134953+00:00",
   "settings": {
-    "l2_start": 5,
+    "l2_start": 4,
     "l_depth": 7,
     "iqr_filter_y": true,
     "iqr_filter_x": true,
@@ -28,7 +28,7 @@
     "mean_mode": "log",
     "confidence_level": 0.9,
     "confidence_level_percent": 90.0,
-    "n_bootstrap": 2000,
+    "n_bootstrap": 5000,
     "peak_ind": 0,
     "weight_mode": "none",
     "weight_floor": 0.0,

@@ -6,7 +6,7 @@ import pytest
 import xarray as xr
 import yaml
 
-from msgi.aux.config_reader import read_config
+from msgi.auxiliary.config_reader import read_config
 from msgi.model.model_preprocessing import split_dir_files
 
 

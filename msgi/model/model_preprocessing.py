@@ -10,7 +10,7 @@ import re
 from dask.diagnostics import ProgressBar
 from datetime import datetime, timedelta
 from glaciation_time_estimator.auxiliary_func.config_reader import read_config as read_gte_config
-from msgi.aux import read_config as read_msgi_config
+from msgi.auxiliary import read_config as read_msgi_config
 
 
 #--------------------------------------------------------------

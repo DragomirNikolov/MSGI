@@ -79,7 +79,7 @@ This calls `resample_dir_files` followed by `split_dir_files`. Both are also ava
 
 ```python
 from glaciation_time_estimator.auxiliary_func.config_reader import read_config as read_gte
-from msgi.aux import read_config as read_msgi
+from msgi.auxiliary import read_config as read_msgi
 from msgi.model.model_preprocessing import resample_dir_files, split_dir_files
 
 gte = read_gte('/path/to/gte_model.yaml')

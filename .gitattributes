@@ -1,0 +1,6 @@
+# Keep text files consistent across Linux and Windows.
+* text=auto eol=lf
+
+# Use native Windows line endings for batch scripts.
+*.bat text eol=crlf
+*.cmd text eol=crlf
